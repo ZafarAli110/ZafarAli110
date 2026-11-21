@@ -40,6 +40,13 @@ I help teams adopt AI that works, through trainings &amp; workshops.
 
 <br/><br/>
 
+**Workshops &amp; Tooling:**
+<a href="https://github.com/ZafarAli110/harness-engineering-slides">Harness Engineering &amp; AI-DLC Slides</a> ·
+<a href="https://github.com/ZafarAli110/agent-slides">agent-slides</a> ·
+<a href="https://zafarali110.github.io/devpad/">DevPad (Live PWA)</a>
+
+<br/><br/>
+
 <a href="https://github.com/ZafarAli110?tab=repositories"><img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZafarAli110&layout=compact&bg_color=0d1117&hide_border=true&title_color=a78bfa&text_color=c9d1d9" alt="Most used languages" /></a>
 
 <a href="https://github.com/ZafarAli110"><img src="https://streak-stats.demolab.com?user=ZafarAli110&background=0d1117&hide_border=true&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff&stroke=30363d" alt="Contribution streak" /></a>
