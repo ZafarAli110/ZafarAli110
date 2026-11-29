@@ -12,6 +12,7 @@ I help teams adopt AI that works, through trainings &amp; workshops.
 <br/>
 
 <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="TypeScript" /></a>
+<a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="44" height="44" alt="Python" /></a>
 <a href="https://bun.sh" title="Bun"><img src="https://skillicons.dev/icons?i=bun&theme=dark" width="44" height="44" alt="Bun" /></a>
 <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" /></a>
 <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" /></a>
