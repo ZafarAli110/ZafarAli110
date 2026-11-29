@@ -13,31 +13,33 @@ I help teams adopt AI that works, through trainings &amp; workshops.
 
 <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="TypeScript" /></a>
 <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="44" height="44" alt="Python" /></a>
+<a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="44" height="44" alt="C#" /></a>
+<a href="https://dotnet.microsoft.com" title=".NET"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="44" height="44" alt=".NET" /></a>
+<a href="https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor" title="Blazor"><img src="icons/blazor.svg" width="44" height="44" alt="Blazor" /></a>
+<br/>
 <a href="https://bun.sh" title="Bun"><img src="https://skillicons.dev/icons?i=bun&theme=dark" width="44" height="44" alt="Bun" /></a>
 <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="Node.js" /></a>
 <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="React" /></a>
 <a href="https://reactnative.dev" title="React Native"><img src="icons/react-native.svg" width="44" height="44" alt="React Native" /></a>
 <a href="https://nestjs.com" title="NestJS"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="44" height="44" alt="NestJS" /></a>
-<a href="https://hono.dev" title="Hono"><img src="icons/hono.svg" width="44" height="44" alt="Hono" /></a>
-<a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="44" height="44" alt="C#" /></a>
-<a href="https://dotnet.microsoft.com" title=".NET"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="44" height="44" alt=".NET" /></a>
-<a href="https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor" title="Blazor"><img src="icons/blazor.svg" width="44" height="44" alt="Blazor" /></a>
 <br/>
+<a href="https://hono.dev" title="Hono"><img src="icons/hono.svg" width="44" height="44" alt="Hono" /></a>
 <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt="PostgreSQL" /></a>
 <a href="https://www.rabbitmq.com" title="RabbitMQ"><img src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" width="44" height="44" alt="RabbitMQ" /></a>
 <a href="https://www.docker.com" title="Docker"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="Docker" /></a>
+<a href="https://www.kernel.org" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" /></a>
+<br/>
 <a href="https://www.jenkins.io" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="44" height="44" alt="Jenkins" /></a>
 <a href="https://www.ansible.com" title="Ansible"><img src="https://skillicons.dev/icons?i=ansible&theme=dark" width="44" height="44" alt="Ansible" /></a>
 <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="44" height="44" alt="GitHub Actions" /></a>
 <a href="https://bitbucket.org" title="Bitbucket"><img src="https://skillicons.dev/icons?i=bitbucket&theme=dark" width="44" height="44" alt="Bitbucket" /></a>
+<a href="https://aspire.dev" title="Aspire"><img src="icons/aspire.svg" width="44" height="44" alt="Aspire" /></a>
+<br/>
 <a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="44" height="44" alt="PowerShell" /></a>
 <a href="https://www.gnu.org/software/bash/" title="Bash"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="44" height="44" alt="Bash" /></a>
-<a href="https://www.kernel.org" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="44" height="44" alt="Linux" /></a>
-<br/>
 <a href="https://claude.com/product/claude-code" title="Claude Code"><img src="icons/claude-code.svg" width="44" height="44" alt="Claude Code" /></a>
 <a href="https://openai.com/codex/" title="Codex"><img src="icons/codex.svg" width="44" height="44" alt="Codex" /></a>
 <a href="https://modelcontextprotocol.io" title="Model Context Protocol (MCP)"><img src="icons/mcp.svg" width="44" height="44" alt="MCP" /></a>
-<a href="https://aspire.dev" title="Aspire"><img src="icons/aspire.svg" width="44" height="44" alt="Aspire" /></a>
 
 <br/><br/>
 
